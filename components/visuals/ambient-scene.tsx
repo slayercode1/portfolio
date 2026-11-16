@@ -29,7 +29,7 @@ export function AmbientScene({ className, variant }: AmbientSceneProps) {
     let cancelled = false
     let disposeScene: (() => void) | undefined
 
-    void import('three').then((THREE) => {
+    const loadScene = () => void import('three').then((THREE) => {
       if (cancelled) return
 
       const renderer = new THREE.WebGLRenderer({
@@ -165,8 +165,20 @@ export function AmbientScene({ className, variant }: AmbientSceneProps) {
       }
     }).catch(() => undefined)
 
+    // Three.js n'est téléchargé qu'à l'approche de la scène : masquée (display: none), elle n'intersecte jamais.
+    const loadObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return
+        loadObserver.disconnect()
+        loadScene()
+      },
+      { rootMargin: '200px' }
+    )
+    loadObserver.observe(container)
+
     return () => {
       cancelled = true
+      loadObserver.disconnect()
       disposeScene?.()
     }
   }, [variant])

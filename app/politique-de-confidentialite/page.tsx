@@ -1,18 +1,23 @@
 import type { Metadata } from 'next'
 import { LegalPage, LegalSection } from '@/components/legal/legal-page'
 import { CONTACT_EMAIL } from '@/lib/constants'
+import { CONTENT_UPDATED_ON, pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Politique de confidentialité',
+const TITLE = 'Politique de confidentialité'
+
+export const metadata: Metadata = pageMetadata({
+  path: '/politique-de-confidentialite',
+  title: TITLE,
   description: 'Fonctionnement du portfolio yann-dev.fr et informations relatives à la confidentialité.',
-}
+})
 
 export default function PolitiqueDeConfidentialitePage() {
   return (
     <LegalPage
       eyebrow="Vie privée"
-      title="Politique de confidentialité"
+      title={TITLE}
       description="Ce portfolio est conçu pour fonctionner avec un minimum de données et sans suivi publicitaire."
+      updatedOn={CONTENT_UPDATED_ON.privacyPolicy}
     >
       <LegalSection title="1. Responsable du site">
         <p>
@@ -58,6 +63,15 @@ export default function PolitiqueDeConfidentialitePage() {
           traiter temporairement des données techniques telles que l’adresse IP, la date de la requête, la
           page demandée et le type de navigateur. Elles servent à acheminer les pages, sécuriser le service et
           diagnostiquer les erreurs.
+        </p>
+        <p>
+          Ce traitement repose sur l’intérêt légitime de l’éditeur à assurer le fonctionnement et la sécurité
+          du site (article 6, paragraphe 1, point f, du RGPD).
+        </p>
+        <p>
+          Cloudflare, Inc. est établie aux États-Unis. Les transferts de données vers ce prestataire sont
+          encadrés par le cadre de protection des données UE–États-Unis (Data Privacy Framework), auquel
+          Cloudflare a adhéré, ainsi que par les clauses contractuelles types de la Commission européenne.
         </p>
         <p>
           Les vidéos de projets sont hébergées directement sur yann-dev.fr. Leur lecture ne déclenche pas de

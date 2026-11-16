@@ -5,9 +5,13 @@ interface LegalPageProps {
   description: string
   eyebrow: string
   title: string
+  // Date ISO (AAAA-MM-JJ) de la dernière modification du texte.
+  updatedOn: string
 }
 
-export function LegalPage({ children, description, eyebrow, title }: LegalPageProps) {
+const updatedOnFormatter = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' })
+
+export function LegalPage({ children, description, eyebrow, title, updatedOn }: LegalPageProps) {
   return (
     <section className="pb-24 pt-28 sm:pb-28 sm:pt-32">
       <div className="section-shell max-w-4xl">
@@ -21,8 +25,8 @@ export function LegalPage({ children, description, eyebrow, title }: LegalPagePr
           <p className="mt-5 max-w-2xl text-base leading-7 text-muted-foreground">
             {description}
           </p>
-          <p className="mt-6 text-xs text-muted-foreground/75">
-            Dernière mise à jour : <time dateTime="2026-08-08">8 août 2026</time>
+          <p className="mt-6 text-xs text-muted-foreground">
+            Dernière mise à jour : <time dateTime={updatedOn}>{updatedOnFormatter.format(new Date(updatedOn))}</time>
           </p>
         </header>
 

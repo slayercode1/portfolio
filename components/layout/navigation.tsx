@@ -9,6 +9,7 @@ import { Logo } from '@/components/ui/logo'
 import { cn } from '@/lib/utils'
 
 const SECTION_LINKS = [
+  { id: 'services', label: 'Services' },
   { id: 'about', label: 'Profil' },
   { id: 'projects', label: 'Projets' },
   { id: 'contact', label: 'Contact' },

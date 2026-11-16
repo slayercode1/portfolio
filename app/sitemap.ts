@@ -1,27 +1,12 @@
 import type { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/constants'
+import { CONTENT_UPDATED_ON } from '@/lib/seo'
 
+// Dates réelles de modification du contenu : la date du build ferait croire à des mises à jour qui n'existent pas.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = SITE_URL
-
   return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/mentions-legales`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/politique-de-confidentialite`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
+    { url: SITE_URL, lastModified: CONTENT_UPDATED_ON.home },
+    { url: `${SITE_URL}/mentions-legales`, lastModified: CONTENT_UPDATED_ON.legalNotice },
+    { url: `${SITE_URL}/politique-de-confidentialite`, lastModified: CONTENT_UPDATED_ON.privacyPolicy },
   ]
 }

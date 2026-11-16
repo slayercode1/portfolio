@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
 
+// CSP fixe plutôt qu'à nonce : un nonce par requête rendrait chaque page dynamique et impossible à mettre en cache.
 const isDevelopment = process.env.NODE_ENV === "development"
 const contentSecurityPolicy = [
   "default-src 'self'",

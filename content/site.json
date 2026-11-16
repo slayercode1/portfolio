@@ -11,8 +11,8 @@
       "icon": "github"
     },
     {
-      "name": "X (Twitter)",
-      "url": "https://twitter.com/YannLeDev",
+      "name": "X",
+      "url": "https://x.com/YannLeDev",
       "icon": "twitter"
     }
   ],
@@ -29,6 +29,9 @@
     "MySQL",
     "MariaDB",
     "Electron",
+    "Rust",
+    "Tauri",
+    "GPUI",
     "Vite.js",
     "Biome",
     "Lua"
@@ -38,56 +41,148 @@
       "title": "Kodl",
       "subtitle": "Projet personnel",
       "description": "Les équipes techniques perdent du temps entre des outils dispersés. Kodl réunit Kanban, sprints, intégration Git, chat et suivi d'équipe dans un seul espace pour simplifier le pilotage des projets.",
-      "image": "/images/projects/kodl-poster.jpg",
+      "image": "/images/projects/kodl.jpg",
       "video": "/videos/kodl-preview.mp4",
-      "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "category": "web",
       "websiteUrl": "https://kodl.fr",
-      "hasLiveUrl": true
+      "hasLiveUrl": true,
+      "imageAlt": "Tableau Kanban du projet « Refonte site Maison Arlo » dans Kodl, avec le panneau Portail client ouvert et ses options de visibilité"
     },
     {
       "title": "Finder",
       "subtitle": "Application Linux",
       "description": "Naviguer entre plusieurs applications ralentit les tâches quotidiennes sous Linux. Finder centralise la recherche de fichiers et d'applications, les commandes, les calculs et les conversions dans un lanceur utilisable sans quitter le clavier.",
-      "image": "/images/projects/finder.png",
+      "image": "/images/projects/finder.jpg",
       "video": "/videos/finder-preview.mp4",
-      "technologies": ["Electron", "TypeScript", "Linux"],
+      "technologies": [
+        "Electron",
+        "TypeScript",
+        "Linux"
+      ],
       "category": "desktop",
       "websiteUrl": "https://slayercode1.github.io/Utilitaire-Ubuntu/",
-      "hasLiveUrl": true
+      "hasLiveUrl": true,
+      "imageAlt": "Lanceur Finder ouvert sur la recherche « rap », avec les résultats par catégorie et l'aperçu d'une image sélectionnée"
     },
     {
       "title": "SEIGOS",
       "subtitle": "Yuakan Innovate",
       "description": "Gérer une entreprise avec des outils séparés complique le suivi de l'activité. Seigos centralise la gestion de projet, les finances et le commerce afin d'offrir aux équipes une vision plus claire et un travail plus fluide.",
-      "image": "/images/projects/seigos-poster.jpg",
+      "image": "/images/projects/seigos.jpg",
       "video": "/videos/seigos-preview.mp4",
-      "technologies": ["MySQL", "MariaDB"],
+      "technologies": [
+        "MySQL",
+        "MariaDB"
+      ],
       "category": "web",
       "websiteUrl": "https://seigos.fr/",
-      "hasLiveUrl": true
+      "hasLiveUrl": true,
+      "imageAlt": "Écran Rentabilité globale de SEIGOS avec chiffre d'affaires, coûts et marge, et le menu des alertes de rentabilité ouvert"
     },
     {
       "title": "OrvexORM",
       "subtitle": "Projet open source",
       "description": "Manipuler directement une base de données FiveM multiplie le code répétitif et les risques d'erreur. OrvexORM fournit modèles, relations, migrations, cache et interface d'administration pour gérer les données sans écrire de requêtes SQL.",
-      "image": "/images/projects/orvexorm-poster.jpg",
+      "image": "/images/projects/orvexorm.jpg",
       "video": "/videos/orvexorm-preview.mp4",
-      "technologies": ["Lua", "MySQL", "MariaDB", "oxmysql"],
+      "technologies": [
+        "Lua",
+        "MySQL",
+        "MariaDB",
+        "oxmysql"
+      ],
       "category": "librairie",
       "websiteUrl": "https://slayercode1.github.io/orvexOrm/",
-      "hasLiveUrl": true
+      "hasLiveUrl": true,
+      "imageAlt": "Orvex Studio affichant la table users filtrée sur le métier police, avec le panneau de modification d'une ligne ouvert"
     }
   ],
   "fr": {
     "hero": {
       "name": "Yann Clain",
-      "title": "Développeur web & mobile · Concepteur d'applications",
+      "title": "Développeur web & mobile freelance · Concepteur d'applications",
       "description": "J'aide les entreprises et les porteurs de projet à cadrer leur besoin, concevoir leur application et la mettre en production. L'objectif : faire gagner du temps aux utilisateurs avec un produit rapide, clair et facile à maintenir.",
       "statement": "Je transforme vos processus complexes en applications simples.",
       "ctaProjects": "Voir les projets",
       "ctaContact": "Parler de votre projet",
-      "availability": "Disponible pour de nouvelles opportunités"
+      "availability": "Disponible pour de nouvelles missions",
+      "location": "En France, missions à distance"
+    },
+    "services": {
+      "title": "Ce que je propose",
+      "description": "Des applications construites autour de votre façon de travailler, livrées en production et faciles à faire évoluer.",
+      "items": [
+        {
+          "key": "web",
+          "title": "Applications web métier",
+          "description": "Outils internes, back-offices et plateformes de gestion sur mesure, pour réunir dans une seule application des outils et des données dispersés.",
+          "tags": [
+            "Next.js",
+            "React",
+            "Node.js",
+            "MySQL"
+          ]
+        },
+        {
+          "key": "mobile",
+          "title": "Applications mobiles",
+          "description": "Applications iOS et Android développées avec React Native et Expo, à partir d'une seule base de code.",
+          "tags": [
+            "React Native",
+            "Expo",
+            "TypeScript"
+          ]
+        },
+        {
+          "key": "desktop",
+          "title": "Outils de bureau",
+          "description": "Applications de bureau légères et rapides en Rust, avec Tauri ou GPUI, quand le navigateur ne suffit pas : accès aux fichiers, raccourcis clavier, intégration au système.",
+          "tags": [
+            "Rust",
+            "Tauri",
+            "GPUI"
+          ]
+        },
+        {
+          "key": "maintenance",
+          "title": "Reprise et maintenance",
+          "description": "Reprise d'une application existante : correction des bugs, mise à jour des dépendances, amélioration des performances et ajout de fonctionnalités.",
+          "tags": [
+            "Correctifs",
+            "Mises à jour",
+            "Évolutions"
+          ]
+        }
+      ],
+      "processTitle": "Comment je travaille",
+      "process": [
+        {
+          "key": "cadrage",
+          "title": "Cadrage",
+          "description": "On part de votre processus actuel et des problèmes de vos utilisateurs pour définir le périmètre."
+        },
+        {
+          "key": "choix-techniques",
+          "title": "Choix techniques",
+          "description": "À partir des maquettes que vous fournissez, je propose l'architecture et les technologies adaptées avant d'écrire le code."
+        },
+        {
+          "key": "developpement",
+          "title": "Développement",
+          "description": "Livraisons régulières que vous testez au fil de l'eau, pour corriger le tir tôt."
+        },
+        {
+          "key": "production",
+          "title": "Mise en production et suivi",
+          "description": "Déploiement, prise en main par vos équipes, puis maintenance et évolutions."
+        }
+      ],
+      "pricing": "Tarif sur devis, après un premier échange pour cadrer votre besoin."
     },
     "about": {
       "title": "Qui suis-je ?",
@@ -95,10 +190,20 @@
       "certificationsTitle": "Certifications",
       "stackTitle": "Stack technique",
       "certifications": [
-        { "key": "expert_isi", "title": "Expert en informatique et systèmes d'information (Bac+5)" },
-        { "key": "cda", "title": "Concepteur Développeur d'Applications (Bac+3/4)" },
-        { "key": "dev_web", "title": "Développeur Web et Web Mobile (Bac+2)" }
-      ]
+        {
+          "key": "expert_isi",
+          "title": "Expert en informatique et systèmes d'information (Bac+5)"
+        },
+        {
+          "key": "cda",
+          "title": "Concepteur Développeur d'Applications (Bac+3/4)"
+        },
+        {
+          "key": "dev_web",
+          "title": "Développeur Web et Web Mobile (Bac+2)"
+        }
+      ],
+      "bio": "Yann Clain est développeur web et mobile freelance. Il travaille à distance pour des entreprises et des porteurs de projet partout en France, du cadrage du besoin à la mise en production. Titulaire du titre « Expert en informatique et systèmes d'information » (Bac+5), il conçoit des applications web avec React, Next.js et Node.js, des applications mobiles avec React Native et Expo, et des outils de bureau en Rust avec Tauri et GPUI. Ses projets vont de la plateforme de gestion d'entreprise (SEIGOS) à l'outil de pilotage d'équipes techniques (Kodl), en passant par un lanceur pour Linux (Finder) et une bibliothèque open source pour les serveurs FiveM (OrvexORM)."
     },
     "contact": {
       "title": "Me contacter",

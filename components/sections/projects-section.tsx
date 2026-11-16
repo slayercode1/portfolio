@@ -9,6 +9,7 @@ interface Project {
   description: string
   hasLiveUrl: boolean
   image: string
+  imageAlt?: string
   subtitle: string
   technologies: string[]
   title: string
@@ -62,7 +63,7 @@ function ProjectItem({ featured, index, project, reversed }: ProjectItemProps) {
         {project.image ? (
           <Image
             src={project.image}
-            alt={`Aperçu du projet ${project.title}`}
+            alt={project.imageAlt ?? `Aperçu du projet ${project.title}`}
             fill
             sizes={featured ? '(max-width: 1024px) calc(100vw - 64px), 720px' : '(max-width: 640px) calc(100vw - 40px), 600px'}
             loading="lazy"
@@ -108,10 +109,10 @@ function ProjectItem({ featured, index, project, reversed }: ProjectItemProps) {
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 underline-offset-4 hover:underline"
+              aria-label={`${project.title}, voir le site (nouvel onglet)`}
             >
               {project.title}
               <ArrowTopRightIcon className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
-              <span className="sr-only">Voir le site</span>
             </a>
           ) : (
             project.title
@@ -152,7 +153,7 @@ export function ProjectsSection({ data: projects }: ProjectsSectionProps) {
     <section id="projects" className="py-16 sm:py-24">
       <div className="section-shell">
         <SectionHeading
-          index="02 · Projets"
+          index="03 · Projets"
           title="Projets sélectionnés"
           description="Des problèmes concrets transformés en produits simples, de la plateforme métier à l’outil desktop."
         />

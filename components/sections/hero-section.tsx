@@ -8,6 +8,7 @@ interface HeroData {
   ctaProjects: string
   ctaContact: string
   availability: string
+  location: string
 }
 
 interface SocialLink {
@@ -63,24 +64,27 @@ export function HeroSection({ data, socials }: HeroSectionProps) {
             <p className="text-lg font-medium leading-7 text-foreground">
               {data.title}
             </p>
+            <p className="mt-2 font-mono text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">
+              {data.location}
+            </p>
             <p className="mt-5 text-[0.9375rem] leading-7 text-foreground/75">
               {data.description}
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
-                href="#projects"
-                className="group inline-flex h-10 cursor-pointer items-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground pressable hover:bg-primary/85"
-              >
-                {data.ctaProjects}
-                <span className="ml-2 transition-transform duration-200 group-hover:translate-y-0.5" aria-hidden="true">↓</span>
-              </a>
-              <a
                 href="#contact"
-                className="group inline-flex h-10 cursor-pointer items-center rounded-full border border-border px-5 text-sm font-semibold text-muted-foreground pressable hover:border-foreground/30 hover:text-foreground"
+                className="group inline-flex h-10 cursor-pointer items-center rounded-full bg-primary px-5 text-sm font-semibold text-primary-foreground pressable hover:bg-primary/85"
               >
                 {data.ctaContact}
                 <span className="ml-2 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true">↗</span>
+              </a>
+              <a
+                href="#projects"
+                className="group inline-flex h-10 cursor-pointer items-center rounded-full border border-border px-5 text-sm font-semibold text-muted-foreground pressable hover:border-foreground/30 hover:text-foreground"
+              >
+                {data.ctaProjects}
+                <span className="ml-2 transition-transform duration-200 group-hover:translate-y-0.5" aria-hidden="true">↓</span>
               </a>
             </div>
           </div>

@@ -8,6 +8,7 @@ interface Certification {
 interface AboutData {
   title: string
   description: string
+  bio: string
   certificationsTitle: string
   stackTitle: string
   certifications: Certification[]
@@ -28,7 +29,8 @@ export function AboutSection({ data }: AboutSectionProps) {
   return (
     <section id="about" className="py-16 sm:py-24">
       <div className="section-shell">
-        <SectionHeading index="01 · Profil" title={data.title} description={data.description} />
+        <SectionHeading index="02 · Profil" title={data.title} description={data.description} />
+        <p className="mt-6 max-w-3xl text-[0.9375rem] leading-7 text-foreground/80">{data.bio}</p>
 
         <div className="mt-12 grid gap-12 lg:grid-cols-2 lg:gap-20">
           {data.certifications.length > 0 && (

@@ -6,36 +6,21 @@ import { NavigationWrapper } from '@/components/layout/navigation-wrapper'
 import { Footer } from '@/components/layout/footer'
 import { Toaster } from '@/components/ui/sonner'
 import { SITE_URL } from '@/lib/constants'
+import { DEFAULT_OPEN_GRAPH, DEFAULT_TWITTER, HOME_TITLE, SITE_DESCRIPTION, TITLE_TEMPLATE } from '@/lib/seo'
 import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Yann Clain | Développeur Web & Mobile',
-    template: '%s | Yann Clain',
+    default: HOME_TITLE,
+    template: TITLE_TEMPLATE,
   },
-  description: "J'aide les entreprises et les porteurs de projet à transformer leurs processus complexes en applications web et mobile simples, rapides et faciles à maintenir.",
+  description: SITE_DESCRIPTION,
   keywords: ['développeur web', 'développeur mobile', 'React', 'Next.js', 'TypeScript', 'Node.js', 'portfolio', 'Yann Clain', 'freelance', 'full-stack'],
   authors: [{ name: 'Yann Clain', url: SITE_URL }],
   creator: 'Yann Clain',
-  alternates: {
-    canonical: SITE_URL,
-  },
-  openGraph: {
-    title: 'Yann Clain | Développeur Web & Mobile',
-    siteName: 'Yann Clain Portfolio',
-    url: SITE_URL,
-    description: "Je transforme les processus complexes en applications web et mobile simples, rapides et faciles à maintenir.",
-    type: 'website',
-    locale: 'fr_FR',
-    alternateLocale: 'en_US',
-  },
-  twitter: {
-    card: 'summary',
-    title: 'Yann Clain | Développeur Web & Mobile',
-    description: "Je transforme les processus complexes en applications web et mobile simples, rapides et faciles à maintenir.",
-    creator: '@YannLeDev',
-  },
+  openGraph: DEFAULT_OPEN_GRAPH,
+  twitter: DEFAULT_TWITTER,
   robots: {
     index: true,
     follow: true,
@@ -47,7 +32,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  manifest: '/manifest.webmanifest',
 }
 
 export default function RootLayout({

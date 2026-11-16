@@ -36,7 +36,7 @@ export function ContactSection({ data }: ContactSectionProps) {
   return (
     <section id="contact" className="py-16 sm:py-24">
       <div className="section-shell">
-        <SectionHeading index="03 · Contact" title={data.title} description={data.description} />
+        <SectionHeading index="04 · Contact" title={data.title} description={data.description} />
 
         <div className="mt-12 flex flex-col gap-6 border-t border-border/70 pt-8 sm:flex-row sm:items-center sm:justify-between">
           <a

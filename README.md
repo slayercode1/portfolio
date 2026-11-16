@@ -2,9 +2,10 @@
 
 Portfolio personnel : [yann-dev.fr](https://yann-dev.fr)
 
-Site **100 % statique** — aucune base de données. Tout le contenu (textes,
-projets, réseaux sociaux, stack technique) vit dans un seul fichier :
-[`content/site.json`](content/site.json).
+Aucune base de données : tout le contenu (textes, projets, réseaux sociaux,
+stack technique) vit dans un seul fichier :
+[`content/site.json`](content/site.json). Les pages sont générées statiquement
+au build.
 
 ## Stack
 

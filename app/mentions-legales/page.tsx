@@ -1,18 +1,23 @@
 import type { Metadata } from 'next'
 import { LegalPage, LegalSection } from '@/components/legal/legal-page'
 import { CONTACT_EMAIL } from '@/lib/constants'
+import { CONTENT_UPDATED_ON, pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Mentions légales',
+const TITLE = 'Mentions légales'
+
+export const metadata: Metadata = pageMetadata({
+  path: '/mentions-legales',
+  title: TITLE,
   description: 'Éditeur, hébergement, propriété intellectuelle et responsabilité du site yann-dev.fr.',
-}
+})
 
 export default function MentionsLegalesPage() {
   return (
     <LegalPage
       eyebrow="Informations légales"
-      title="Mentions légales"
+      title={TITLE}
       description="Les informations relatives à l’édition, à l’hébergement et à l’utilisation de ce portfolio."
+      updatedOn={CONTENT_UPDATED_ON.legalNotice}
     >
       <LegalSection title="1. Éditeur du site">
         <p>
