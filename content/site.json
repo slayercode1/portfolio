@@ -40,7 +40,7 @@
     {
       "title": "Kodl",
       "subtitle": "Projet personnel",
-      "description": "Les équipes techniques perdent du temps entre des outils dispersés. Kodl réunit Kanban, sprints, intégration Git, chat et suivi d'équipe dans un seul espace pour simplifier le pilotage des projets.",
+      "description": "Kodl rassemble au même endroit le Kanban, les sprints, l'intégration Git, le chat et le suivi d'équipe. Les équipes techniques pilotent leurs projets sans jongler entre plusieurs outils.",
       "image": "/images/projects/kodl.jpg",
       "video": "/videos/kodl-preview.mp4",
       "technologies": [
@@ -56,7 +56,7 @@
     {
       "title": "Finder",
       "subtitle": "Application Linux",
-      "description": "Naviguer entre plusieurs applications ralentit les tâches quotidiennes sous Linux. Finder centralise la recherche de fichiers et d'applications, les commandes, les calculs et les conversions dans un lanceur utilisable sans quitter le clavier.",
+      "description": "Un lanceur pour Linux qui se pilote entièrement au clavier. Finder retrouve fichiers et applications, lance des commandes, s'occupe des calculs et des conversions, sans passer d'une fenêtre à l'autre.",
       "image": "/images/projects/finder.jpg",
       "video": "/videos/finder-preview.mp4",
       "technologies": [
@@ -72,7 +72,7 @@
     {
       "title": "SEIGOS",
       "subtitle": "Yuakan Innovate",
-      "description": "Gérer une entreprise avec des outils séparés complique le suivi de l'activité. Seigos centralise la gestion de projet, les finances et le commerce afin d'offrir aux équipes une vision plus claire et un travail plus fluide.",
+      "description": "Quand la gestion de projet, les finances et le commerce vivent dans des outils séparés, l'activité devient difficile à suivre. SEIGOS réunit les trois pour que les équipes voient au même endroit où en est l'entreprise.",
       "image": "/images/projects/seigos.jpg",
       "video": "/videos/seigos-preview.mp4",
       "technologies": [
@@ -106,7 +106,7 @@
     "hero": {
       "name": "Yann Clain",
       "title": "Développeur web & mobile freelance · Concepteur d'applications",
-      "description": "J'aide les entreprises et les porteurs de projet à cadrer leur besoin, concevoir leur application et la mettre en production. L'objectif : faire gagner du temps aux utilisateurs avec un produit rapide, clair et facile à maintenir.",
+      "description": "J'accompagne entreprises et porteurs de projet du cadrage du besoin jusqu'à la mise en production. Le but : une application qui fait gagner du temps à ceux qui l'utilisent, et qui reste simple à maintenir.",
       "statement": "Je transforme vos processus complexes en applications simples.",
       "ctaProjects": "Voir les projets",
       "ctaContact": "Parler de votre projet",
@@ -115,12 +115,12 @@
     },
     "services": {
       "title": "Ce que je propose",
-      "description": "Des applications construites autour de votre façon de travailler, livrées en production et faciles à faire évoluer.",
+      "description": "Des applications pensées pour votre façon de travailler, mises en production et faciles à faire évoluer.",
       "items": [
         {
           "key": "web",
           "title": "Applications web métier",
-          "description": "Outils internes, back-offices et plateformes de gestion sur mesure, pour réunir dans une seule application des outils et des données dispersés.",
+          "description": "Outils internes, back-offices et plateformes de gestion sur mesure, pour rassembler dans une seule application des outils et des données éparpillés.",
           "tags": [
             "Next.js",
             "React",
@@ -151,7 +151,7 @@
         {
           "key": "maintenance",
           "title": "Reprise et maintenance",
-          "description": "Reprise d'une application existante : correction des bugs, mise à jour des dépendances, amélioration des performances et ajout de fonctionnalités.",
+          "description": "Je reprends votre application existante : correction des bugs, mise à jour des dépendances, gains de performance et nouvelles fonctionnalités.",
           "tags": [
             "Correctifs",
             "Mises à jour",
@@ -186,7 +186,7 @@
     },
     "about": {
       "title": "Qui suis-je ?",
-      "description": "Je pars du problème rencontré par vos utilisateurs pour construire une solution adaptée, simple à utiliser et facile à faire évoluer.",
+      "description": "Je pars du problème que rencontrent vos utilisateurs pour construire une application simple à prendre en main, et facile à faire évoluer ensuite.",
       "certificationsTitle": "Certifications",
       "stackTitle": "Stack technique",
       "certifications": [
@@ -207,7 +207,7 @@
     },
     "contact": {
       "title": "Me contacter",
-      "description": "Vous avez un processus à simplifier ou une application à construire ? Présentez-moi votre besoin et échangeons sur la solution la plus adaptée."
+      "description": "Vous avez un processus à simplifier ou une application à construire ? Décrivez-moi votre besoin, et nous verrons ensemble comment y répondre."
     }
   }
 }

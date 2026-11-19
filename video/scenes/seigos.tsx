@@ -666,7 +666,7 @@ function StageScene() {
       <AbsoluteFill style={{ opacity: note }}>
         <HandNote
           start={NOTE_AT}
-          lines={['Alerte avant que', 'la marge fonde']}
+          lines={['Alerté avant que', 'la marge fonde']}
           textAt={[150, 470]}
           from={[300, 462]}
           control={[316, rowTarget[1] + 4]}

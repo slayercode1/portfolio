@@ -256,7 +256,7 @@ type Calculation = { query: string; start: number; cps: number; value: string; l
 // Le résultat n'apparaît que lorsque la requête est interprétable (requête complète) ; avant, un simple placeholder.
 const CALCULATIONS: Calculation[] = [
   { query: '12 % de 340 €', start: 3, cps: 24, value: '40,80 €', label: 'Calcul · 340 × 0,12', note: ['Sans ouvrir', 'la calculatrice'] },
-  { query: '5 km en miles', start: 50, cps: 28, value: '3,11 mi', label: 'Conversion · kilomètres → miles', note: ['Ni de', 'convertisseur'] },
+  { query: '5 km en miles', start: 50, cps: 28, value: '3,11 mi', label: 'Conversion · kilomètres → miles', note: ['Ni un', 'convertisseur'] },
 ]
 // Sélection de la première requête avant de taper la suivante.
 const SWAP_SELECT = 46

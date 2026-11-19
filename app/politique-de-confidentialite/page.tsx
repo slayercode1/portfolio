@@ -8,7 +8,7 @@ const TITLE = 'Politique de confidentialité'
 export const metadata: Metadata = pageMetadata({
   path: '/politique-de-confidentialite',
   title: TITLE,
-  description: 'Fonctionnement du portfolio yann-dev.fr et informations relatives à la confidentialité.',
+  description: 'Quelles données le portfolio yann-dev.fr traite, pourquoi, et comment exercer vos droits.',
 })
 
 export default function PolitiqueDeConfidentialitePage() {
@@ -35,9 +35,9 @@ export default function PolitiqueDeConfidentialitePage() {
           n’enregistre donc ni nom, ni numéro de téléphone, ni message dans une base de données.
         </p>
         <p>
-          L’adresse e-mail de Yann Clain est seulement affichée et peut être copiée. Si vous choisissez
-          ensuite d’envoyer un e-mail depuis votre propre messagerie, cet échange a lieu en dehors du site et
-          contient uniquement les informations que vous décidez de communiquer.
+          L’adresse e-mail de Yann Clain est seulement affichée et peut être copiée. Si vous envoyez
+          ensuite un e-mail depuis votre propre messagerie, l’échange se fait en dehors du site et ne
+          contient que les informations que vous choisissez d’y mettre.
         </p>
       </LegalSection>
 
@@ -81,9 +81,9 @@ export default function PolitiqueDeConfidentialitePage() {
 
       <LegalSection title="6. Liens vers des services externes">
         <p>
-          Les liens vers les projets et réseaux sociaux ne transmettent des informations à ces services
-          qu’après votre clic. Leur traitement des données relève alors de leurs propres politiques de
-          confidentialité.
+          Les liens vers les projets et les réseaux sociaux ne transmettent d’informations à ces services
+          qu’après votre clic. Une fois sur leur site, c’est leur propre politique de confidentialité qui
+          s’applique.
         </p>
       </LegalSection>
 

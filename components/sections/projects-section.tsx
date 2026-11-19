@@ -155,7 +155,7 @@ export function ProjectsSection({ data: projects }: ProjectsSectionProps) {
         <SectionHeading
           index="03 · Projets"
           title="Projets sélectionnés"
-          description="Des problèmes concrets transformés en produits simples, de la plateforme métier à l’outil desktop."
+          description="Des problèmes concrets réglés par des produits simples : une plateforme métier, un lanceur Linux, une bibliothèque open source."
         />
 
         <div className="mt-12 grid gap-x-8 gap-y-16 sm:grid-cols-2">

@@ -17,7 +17,7 @@ function buildStructuredData() {
         '@id': PERSON_ID,
         name: hero.name,
         url: SITE_URL,
-        jobTitle: 'Développeur web & mobile freelance',
+        jobTitle: 'Développeur web et mobile freelance',
         description: SITE_DESCRIPTION,
         email: `mailto:${CONTACT_EMAIL}`,
         knowsAbout: site.technologies,

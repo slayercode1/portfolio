@@ -109,7 +109,7 @@ export function HeroSection({ data, socials }: HeroSectionProps) {
             href="#about"
             className="w-fit cursor-pointer font-mono text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-muted-foreground pressable hover:text-foreground"
           >
-            Défiler pour découvrir <span className="ml-2" aria-hidden="true">↓</span>
+            Faire défiler la page <span className="ml-2" aria-hidden="true">↓</span>
           </a>
         </div>
       </div>

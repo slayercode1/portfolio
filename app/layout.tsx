@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: TITLE_TEMPLATE,
   },
   description: SITE_DESCRIPTION,
-  keywords: ['développeur web', 'développeur mobile', 'React', 'Next.js', 'TypeScript', 'Node.js', 'portfolio', 'Yann Clain', 'freelance', 'full-stack'],
+  keywords: ['développeur web et mobile freelance', 'applications métier', 'développeur React Native', 'Expo', 'Tauri', 'Rust', 'React', 'Next.js', 'TypeScript', 'Node.js', 'mission à distance', 'France', 'Yann Clain'],
   authors: [{ name: 'Yann Clain', url: SITE_URL }],
   creator: 'Yann Clain',
   openGraph: DEFAULT_OPEN_GRAPH,

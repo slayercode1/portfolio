@@ -16,7 +16,7 @@ export default function MentionsLegalesPage() {
     <LegalPage
       eyebrow="Informations légales"
       title={TITLE}
-      description="Les informations relatives à l’édition, à l’hébergement et à l’utilisation de ce portfolio."
+      description="Qui édite ce portfolio, où il est hébergé et dans quelles conditions vous pouvez l’utiliser."
       updatedOn={CONTENT_UPDATED_ON.legalNotice}
     >
       <LegalSection title="1. Éditeur du site">
@@ -40,7 +40,7 @@ export default function MentionsLegalesPage() {
 
       <LegalSection title="3. Hébergement et diffusion">
         <p>
-          L’application est déployée sur un serveur privé virtuel auprès d’OVH SAS, 2 rue Kellermann,
+          Le site est déployé sur un serveur privé virtuel chez OVH SAS, 2 rue Kellermann,
           59100 Roubaix, France — téléphone : +33 9 72 10 10 07.
         </p>
         <p>
@@ -63,8 +63,8 @@ export default function MentionsLegalesPage() {
 
       <LegalSection title="5. Liens externes et responsabilité">
         <p>
-          Ce portfolio contient des liens vers des sites et dépôts externes. Yann Clain ne contrôle pas leur
-          disponibilité ni leurs contenus. Les informations publiées sur ce site sont fournies à titre de
+          Ce portfolio renvoie vers des sites et des dépôts externes. Yann Clain ne contrôle ni leur
+          disponibilité ni leur contenu. Les informations publiées sur ce site sont fournies à titre de
           présentation et peuvent évoluer.
         </p>
       </LegalSection>

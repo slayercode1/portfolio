@@ -1,9 +1,9 @@
 # Portfolio — Yann Clain
 
-Portfolio personnel : [yann-dev.fr](https://yann-dev.fr)
+Mon portfolio de développeur web et mobile freelance : [yann-dev.fr](https://yann-dev.fr)
 
-Aucune base de données : tout le contenu (textes, projets, réseaux sociaux,
-stack technique) vit dans un seul fichier :
+Pas de base de données : tout le contenu (textes, projets, réseaux sociaux,
+stack technique) tient dans un seul fichier,
 [`content/site.json`](content/site.json). Les pages sont générées statiquement
 au build.
 
@@ -21,11 +21,11 @@ bun install
 bun run dev
 ```
 
-Le site est accessible sur http://localhost:3000.
+Le site tourne ensuite sur http://localhost:3000.
 
 ## Mettre à jour le contenu
 
-Éditez `content/site.json` :
+Tout se modifie dans `content/site.json` :
 
 | Clé            | Contenu                                      |
 | -------------- | -------------------------------------------- |

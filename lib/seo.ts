@@ -6,14 +6,14 @@ const TITLE_SUFFIX = ' | Yann Clain'
 export const TITLE_TEMPLATE = `%s${TITLE_SUFFIX}`
 export const HOME_TITLE = 'Yann Clain | Développeur web & mobile freelance'
 // Description de référence du site : meta description, JSON-LD et manifest la partagent pour décrire la même entité.
-export const SITE_DESCRIPTION = "Yann Clain, développeur web et mobile freelance en France : applications métier, mobiles et outils de bureau sur mesure, du cadrage à la mise en production."
-export const SHARE_DESCRIPTION = "Je transforme les processus complexes en applications web et mobile simples, rapides et faciles à maintenir."
+export const SITE_DESCRIPTION = "Yann Clain, développeur web et mobile freelance en France, à distance : applications métier, apps mobiles et outils de bureau, du cadrage à la maintenance."
+export const SHARE_DESCRIPTION = "Je développe des applications web et mobiles pour vos processus métier, du cadrage à la mise en production."
 
 export const OG_IMAGE_ALT = `${site.fr.hero.name} — ${site.fr.hero.statement}`
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 }
 
 const SHARED_OPEN_GRAPH = {
-  siteName: 'Yann Clain Portfolio',
+  siteName: 'Portfolio de Yann Clain',
   type: 'website',
   locale: 'fr_FR',
   // Image générée par app/opengraph-image.tsx ; à répéter car une page qui définit openGraph perd celle du segment racine.

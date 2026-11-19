@@ -29,7 +29,7 @@ export function ContactSection({ data }: ContactSectionProps) {
       await navigator.clipboard.writeText(CONTACT_EMAIL)
       setEmailCopied(true)
     } catch {
-      toast.error("Impossible de copier l'adresse. Sélectionnez-la pour la copier manuellement.")
+      toast.error("La copie n'a pas fonctionné. Sélectionnez l'adresse pour la copier à la main.")
     }
   }
 
