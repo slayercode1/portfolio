@@ -43,127 +43,6 @@
 
   --color-highlight: hsl(var(--highlight));
   --color-highlight-foreground: hsl(var(--highlight-foreground));
-
-  --animate-accordion-down: accordion-down 0.2s ease-out;
-  --animate-accordion-up: accordion-up 0.2s ease-out;
-  --animate-fade-in: fade-in 0.2s ease-out;
-  --animate-fade-out: fade-out 0.15s ease-out;
-  --animate-fade-in-up: fade-in-up 0.25s ease-out both;
-  --animate-zoom-in: zoom-in 0.2s ease-out;
-  --animate-zoom-out: zoom-out 0.15s ease-out;
-  --animate-slide-in-from-top: slide-in-from-top 0.2s ease-out;
-  --animate-slide-in-from-bottom: slide-in-from-bottom 0.2s ease-out;
-  --animate-slide-in-from-left: slide-in-from-left 0.2s ease-out;
-  --animate-slide-in-from-right: slide-in-from-right 0.2s ease-out;
-  --animate-slide-out-to-top: slide-out-to-top 0.2s ease-out;
-  --animate-slide-out-to-bottom: slide-out-to-bottom 0.2s ease-out;
-  --animate-slide-out-to-left: slide-out-to-left 0.2s ease-out;
-  --animate-slide-out-to-right: slide-out-to-right 0.2s ease-out;
-  --animate-spin: spin 1s linear infinite;
-  --animate-loop-scroll: loop-scroll 40s linear infinite;
-
-  @keyframes accordion-down {
-    from { height: 0; }
-    to { height: var(--radix-accordion-content-height); }
-  }
-
-  @keyframes accordion-up {
-    from { height: var(--radix-accordion-content-height); }
-    to { height: 0; }
-  }
-
-  @keyframes fade-in {
-    from { opacity: 0; }
-    to { opacity: 1; }
-  }
-
-  @keyframes fade-out {
-    from { opacity: 1; }
-    to { opacity: 0; }
-  }
-
-  @keyframes fade-in-up {
-    from {
-      opacity: 0;
-      transform: translateY(6px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes zoom-in {
-    from {
-      opacity: 0;
-      transform: scale(0.98);
-    }
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
-  }
-
-  @keyframes zoom-out {
-    from {
-      opacity: 1;
-      transform: scale(1);
-    }
-    to {
-      opacity: 0;
-      transform: scale(0.98);
-    }
-  }
-
-  @keyframes slide-in-from-top {
-    from { transform: translateY(-100%); }
-    to { transform: translateY(0); }
-  }
-
-  @keyframes slide-in-from-bottom {
-    from { transform: translateY(100%); }
-    to { transform: translateY(0); }
-  }
-
-  @keyframes slide-in-from-left {
-    from { transform: translateX(-100%); }
-    to { transform: translateX(0); }
-  }
-
-  @keyframes slide-in-from-right {
-    from { transform: translateX(100%); }
-    to { transform: translateX(0); }
-  }
-
-  @keyframes slide-out-to-top {
-    from { transform: translateY(0); }
-    to { transform: translateY(-100%); }
-  }
-
-  @keyframes slide-out-to-bottom {
-    from { transform: translateY(0); }
-    to { transform: translateY(100%); }
-  }
-
-  @keyframes slide-out-to-left {
-    from { transform: translateX(0); }
-    to { transform: translateX(-100%); }
-  }
-
-  @keyframes slide-out-to-right {
-    from { transform: translateX(0); }
-    to { transform: translateX(100%); }
-  }
-
-  @keyframes spin {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
-  }
-
-  @keyframes loop-scroll {
-    from { transform: translateX(0); }
-    to { transform: translateX(-100%); }
-  }
 }
 
 /* Palette monochrome : gris profonds, blanc et nuances neutres. */
@@ -242,12 +121,20 @@
   @apply border-border;
 }
 
+/* Décalage des ancres sous la barre fixe : 64 px de barre + la rangée de liens sur mobile. */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 7.25rem;
   scrollbar-color: hsl(var(--highlight) / 0.72) hsl(var(--background));
   scrollbar-gutter: stable;
   scrollbar-width: thin;
   color-scheme: light;
+}
+
+@media (width >= 40rem) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
 }
 
 html.dark {
@@ -359,22 +246,6 @@ h1, h2, h3, h4, h5, h6 {
   @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12 2xl:max-w-[88rem];
 }
 
-.container-narrow {
-  @apply mx-auto w-full max-w-3xl px-5 sm:px-8;
-}
-
-.container-custom {
-  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
-}
-
-.section {
-  @apply py-16 md:py-24;
-}
-
-section[id] {
-  scroll-margin-top: 4.5rem;
-}
-
 .hero-grid {
   background-image:
     linear-gradient(hsl(var(--foreground) / 0.055) 1px, transparent 1px),
@@ -386,16 +257,15 @@ section[id] {
 /* ============================================
    UTILITAIRES
    ============================================ */
-.spinner-loader {
-  @apply inline-flex items-center gap-2;
+/* Pastille de disponibilité : quelques pulsations à l'arrivée, puis un point fixe. */
+@utility animate-ping-limited {
+  animation: availability-ping 1s cubic-bezier(0, 0, 0.2, 1) 3 forwards;
 }
 
-.spinner-loader::before {
-  content: '';
-  @apply w-4 h-4 border-2 border-current border-t-transparent rounded-full animate-spin;
-}
-
-/* Compat admin : ancien effet gradient rendu neutre */
-.text-gradient {
-  color: hsl(var(--foreground));
+@keyframes availability-ping {
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
 }

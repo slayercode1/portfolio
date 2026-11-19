@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { ImageResponse } from 'next/og'
 import site from '@/content/site.json'
 import { OG_IMAGE_ALT, OG_IMAGE_SIZE } from '@/lib/seo'
+import { DARK_THEME_COLORS } from '@/lib/theme-colors'
 
 export const alt = OG_IMAGE_ALT
 export const size = OG_IMAGE_SIZE
@@ -10,11 +11,11 @@ export const contentType = 'image/png'
 
 // Valeurs du thème sombre de app/globals.css (Satori ne lit pas les variables CSS).
 const colors = {
-  background: '#1C1C1C',
-  foreground: '#F5F5F5',
-  muted: '#B3B3B3',
-  border: '#3D3D3D',
-  highlight: '#5DAC86',
+  background: DARK_THEME_COLORS.background,
+  foreground: DARK_THEME_COLORS.foreground,
+  muted: DARK_THEME_COLORS.mutedForeground,
+  border: DARK_THEME_COLORS.border,
+  highlight: DARK_THEME_COLORS.highlight,
 }
 
 const fontsDirectory = join(process.cwd(), 'node_modules/geist/dist/fonts')

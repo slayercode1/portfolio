@@ -1,6 +1,6 @@
 'use client'
 
-import { useTheme } from "next-themes"
+import { useTheme } from "@/components/layout/theme-provider"
 import { Toaster as Sonner } from "sonner"
 import { useSyncExternalStore } from "react"
 
@@ -9,7 +9,7 @@ type ToasterProps = React.ComponentProps<typeof Sonner>
 const subscribeNoop = () => () => {}
 
 const Toaster = ({ ...props }: ToasterProps) => {
-  // Vrai uniquement côté client, sans rendu supplémentaire après l'hydratation.
+  // Faux au rendu serveur et à l'hydratation, puis vrai : un rendu de rattrapage suit l'hydratation pour afficher le Toaster côté client.
   const mounted = useSyncExternalStore(subscribeNoop, () => true, () => false)
   const { theme = "system" } = useTheme()
 

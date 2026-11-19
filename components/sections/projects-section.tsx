@@ -1,7 +1,8 @@
 import { ArrowTopRightIcon } from '@radix-ui/react-icons'
 import Image from 'next/image'
 import { SectionHeading } from '@/components/ui/section-heading'
-import { ProjectHoverVideo } from '@/components/ui/marketing-video'
+import { ProjectHoverVideo } from '@/components/ui/project-hover-video'
+import { isFeatured } from '@/lib/projects'
 import { cn } from '@/lib/utils'
 
 interface Project {
@@ -18,7 +19,11 @@ interface Project {
 }
 
 interface ProjectsSectionProps {
-  data: Project[]
+  data: {
+    title: string
+    description: string
+    items: Project[]
+  }
 }
 
 interface ProjectItemProps {
@@ -65,7 +70,7 @@ function ProjectItem({ featured, index, project, reversed }: ProjectItemProps) {
             src={project.image}
             alt={project.imageAlt ?? `Aperçu du projet ${project.title}`}
             fill
-            sizes={featured ? '(max-width: 1024px) calc(100vw - 64px), 720px' : '(max-width: 640px) calc(100vw - 40px), 600px'}
+            sizes={featured ? '(max-width: 1024px) calc(100vw - 64px), 720px' : '(max-width: 640px) calc(100vw - 40px), (max-width: 1024px) calc(50vw - 48px), (max-width: 1280px) calc(50vw - 64px), 600px'}
             loading="lazy"
             className={cn(
               'object-cover object-top transition-transform duration-500 ease-out',
@@ -140,13 +145,9 @@ function ProjectItem({ featured, index, project, reversed }: ProjectItemProps) {
   )
 }
 
-// Le premier projet est mis en avant ; le dernier aussi s'il resterait seul sur sa ligne.
-function isFeatured(index: number, total: number) {
-  const lastIsAlone = (total - 1) % 2 === 1
-  return index === 0 || (lastIsAlone && index === total - 1)
-}
+export function ProjectsSection({ data }: ProjectsSectionProps) {
+  const { title, description, items: projects } = data
 
-export function ProjectsSection({ data: projects }: ProjectsSectionProps) {
   if (projects.length === 0) return null
 
   return (
@@ -154,8 +155,8 @@ export function ProjectsSection({ data: projects }: ProjectsSectionProps) {
       <div className="section-shell">
         <SectionHeading
           index="03 · Projets"
-          title="Projets sélectionnés"
-          description="Des problèmes concrets réglés par des produits simples : une plateforme métier, un lanceur Linux, une bibliothèque open source."
+          title={title}
+          description={description}
         />
 
         <div className="mt-12 grid gap-x-8 gap-y-16 sm:grid-cols-2">

@@ -1,4 +1,5 @@
 import { SectionHeading } from '@/components/ui/section-heading'
+import { splitCertificationTitle } from '@/lib/certifications'
 
 interface Certification {
   key: string
@@ -17,12 +18,6 @@ interface AboutData {
 
 interface AboutSectionProps {
   data: AboutData
-}
-
-// Sépare « Intitulé (Bac+5) » en intitulé et niveau pour les afficher sur deux colonnes.
-function splitCertificationTitle(title: string) {
-  const match = title.match(/^(.*?)\s*\(([^)]+)\)$/)
-  return match ? { name: match[1], level: match[2] } : { name: title, level: null }
 }
 
 export function AboutSection({ data }: AboutSectionProps) {

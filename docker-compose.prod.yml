@@ -1,6 +1,7 @@
 services:
   web:
-    image: ghcr.io/slayercode1/portfolio:latest
+    # IMAGE_TAG est exporté par le workflow de déploiement (SHA du commit) ; obligatoire pour ne jamais tirer un latest non épinglé.
+    image: ghcr.io/slayercode1/portfolio:${IMAGE_TAG:?IMAGE_TAG requis}
     container_name: portfolio-web
     restart: unless-stopped
     environment:
@@ -14,9 +15,13 @@ services:
       start_period: 30s
       retries: 3
     read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
     tmpfs:
       - /tmp
-      - /app/.next/cache
+      - /app/.next/cache:uid=1001,gid=1001,mode=0755
     deploy:
       resources:
         limits:

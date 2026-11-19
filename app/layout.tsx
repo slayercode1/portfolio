@@ -6,6 +6,7 @@ import { NavigationWrapper } from '@/components/layout/navigation-wrapper'
 import { Footer } from '@/components/layout/footer'
 import { Toaster } from '@/components/ui/sonner'
 import { SITE_URL } from '@/lib/constants'
+import { DARK_THEME_COLORS, LIGHT_THEME_COLORS } from '@/lib/theme-colors'
 import { DEFAULT_OPEN_GRAPH, DEFAULT_TWITTER, HOME_TITLE, SITE_DESCRIPTION, TITLE_TEMPLATE } from '@/lib/seo'
 import './globals.css'
 
@@ -45,8 +46,8 @@ export default function RootLayout({
         <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png" />
         <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
-        <meta name="theme-color" content="#1C1C1C" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content={LIGHT_THEME_COLORS.background} media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content={DARK_THEME_COLORS.background} media="(prefers-color-scheme: dark)" />
       </head>
       <body className="min-h-screen bg-background antialiased">
         <ThemeProvider defaultTheme="dark" storageKey="portfolio-theme">

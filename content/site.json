@@ -2,18 +2,15 @@
   "socials": [
     {
       "name": "LinkedIn",
-      "url": "https://www.linkedin.com/in/yann-clain-185a91235/",
-      "icon": "linkedin"
+      "url": "https://www.linkedin.com/in/yann-clain-185a91235/"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/slayercode1",
-      "icon": "github"
+      "url": "https://github.com/slayercode1"
     },
     {
       "name": "X",
-      "url": "https://x.com/YannLeDev",
-      "icon": "twitter"
+      "url": "https://x.com/YannLeDev"
     }
   ],
   "technologies": [
@@ -204,6 +201,10 @@
         }
       ],
       "bio": "Yann Clain est développeur web et mobile freelance. Il travaille à distance pour des entreprises et des porteurs de projet partout en France, du cadrage du besoin à la mise en production. Titulaire du titre « Expert en informatique et systèmes d'information » (Bac+5), il conçoit des applications web avec React, Next.js et Node.js, des applications mobiles avec React Native et Expo, et des outils de bureau en Rust avec Tauri et GPUI. Ses projets vont de la plateforme de gestion d'entreprise (SEIGOS) à l'outil de pilotage d'équipes techniques (Kodl), en passant par un lanceur pour Linux (Finder) et une bibliothèque open source pour les serveurs FiveM (OrvexORM)."
+    },
+    "projects": {
+      "title": "Projets sélectionnés",
+      "description": "Des problèmes concrets réglés par des produits simples : une plateforme métier, un outil de gestion d'entreprise, un lanceur Linux et une bibliothèque open source."
     },
     "contact": {
       "title": "Me contacter",

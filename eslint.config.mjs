@@ -10,7 +10,7 @@ const config = [
     },
   },
   {
-    ignores: ['.next/**', 'node_modules/**', 'out/**', 'next-env.d.ts', '.design-preview/**'],
+    ignores: ['.next/**', 'node_modules/**', 'next-env.d.ts'],
   },
 ]
 

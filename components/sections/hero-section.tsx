@@ -23,7 +23,7 @@ interface HeroSectionProps {
 
 export function HeroSection({ data, socials }: HeroSectionProps) {
   return (
-    <section id="home" className="relative min-h-svh overflow-hidden pb-8 pt-24 sm:pt-28">
+    <section id="home" className="relative min-h-svh overflow-hidden pb-8 pt-32 sm:pt-28">
       <div className="hero-grid pointer-events-none absolute inset-0" aria-hidden="true" />
       <div
         className="pointer-events-none absolute inset-y-0 left-0 z-[1] hidden w-[64%] bg-gradient-to-r from-background via-background/90 to-transparent lg:block"
@@ -45,7 +45,7 @@ export function HeroSection({ data, socials }: HeroSectionProps) {
           <div>
             <p className="material inline-flex w-fit items-center gap-2.5 rounded-full border border-border/80 bg-surface/60 py-1.5 pl-3 pr-3.5 font-mono text-[0.625rem] font-medium uppercase tracking-[0.08em] sm:text-[0.6875rem] sm:tracking-[0.12em] text-muted-foreground backdrop-blur-sm">
               <span className="relative flex h-1.5 w-1.5" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-highlight opacity-60" />
+                <span className="absolute inline-flex h-full w-full animate-ping-limited rounded-full bg-highlight opacity-60" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-highlight" />
               </span>
               {data.availability}

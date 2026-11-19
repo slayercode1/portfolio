@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { LegalPage, LegalSection } from '@/components/legal/legal-page'
-import { CONTACT_EMAIL } from '@/lib/constants'
+import { CONTACT_EMAIL, LEGAL_PUBLISHER } from '@/lib/constants'
 import { CONTENT_UPDATED_ON, pageMetadata } from '@/lib/seo'
 
 const TITLE = 'Mentions légales'
@@ -22,10 +22,18 @@ export default function MentionsLegalesPage() {
       <LegalSection title="1. Éditeur du site">
         <p>
           Le site <strong className="font-semibold text-foreground">yann-dev.fr</strong> est un portfolio
-          personnel édité par Yann Clain, particulier résidant en France.
+          professionnel édité par Yann Clain, {LEGAL_PUBLISHER.legalForm.toLowerCase()}.
+        </p>
+        <p>SIRET : {LEGAL_PUBLISHER.siret}</p>
+        <p>Adresse : {LEGAL_PUBLISHER.address}</p>
+        <p>
+          Téléphone :{' '}
+          <a className="font-medium text-foreground underline underline-offset-4" href={LEGAL_PUBLISHER.phoneHref}>
+            {LEGAL_PUBLISHER.phone}
+          </a>
         </p>
         <p>
-          Contact :{' '}
+          E-mail :{' '}
           <a className="font-medium text-foreground underline underline-offset-4" href={`mailto:${CONTACT_EMAIL}`}>
             {CONTACT_EMAIL}
           </a>

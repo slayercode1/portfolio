@@ -13,7 +13,7 @@ export function HomeContent() {
       <HeroSection data={content.hero} socials={site.socials} />
       <ServicesSection data={content.services} />
       <AboutSection data={{ ...content.about, technologies: site.technologies }} />
-      <ProjectsSection data={site.projects} />
+      <ProjectsSection data={{ ...content.projects, items: site.projects }} />
       <ContactSection data={content.contact} />
     </>
   )

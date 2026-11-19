@@ -35,9 +35,9 @@ export default function PolitiqueDeConfidentialitePage() {
           n’enregistre donc ni nom, ni numéro de téléphone, ni message dans une base de données.
         </p>
         <p>
-          L’adresse e-mail de Yann Clain est seulement affichée et peut être copiée. Si vous envoyez
-          ensuite un e-mail depuis votre propre messagerie, l’échange se fait en dehors du site et ne
-          contient que les informations que vous choisissez d’y mettre.
+          L’adresse e-mail de Yann Clain est affichée sur le site : un clic l’ouvre dans votre messagerie
+          et elle peut aussi être copiée. Le message que vous envoyez ensuite part de votre propre
+          messagerie, en dehors du site, et ne contient que les informations que vous choisissez d’y mettre.
         </p>
       </LegalSection>
 
@@ -55,6 +55,15 @@ export default function PolitiqueDeConfidentialitePage() {
           Cette préférence reste sur votre appareil et peut être supprimée depuis les réglages du navigateur.
         </p>
         <p>Aucun cookie publicitaire ou de mesure d’audience n’est déposé par le site.</p>
+        <p>
+          Cloudflare, qui protège et accélère le site, peut ajouter à la page des scripts techniques selon
+          sa configuration : optimisation du chargement des scripts, protection de l’adresse e-mail contre
+          les robots, détection des robots. Il peut aussi déposer des cookies techniques strictement
+          nécessaires à la sécurité, par exemple{' '}
+          <code className="rounded bg-muted px-1.5 py-0.5 text-sm text-foreground">__cf_bm</code> ou{' '}
+          <code className="rounded bg-muted px-1.5 py-0.5 text-sm text-foreground">cf_clearance</code>. Ces
+          scripts et cookies ne servent ni à la publicité ni à la mesure d’audience.
+        </p>
       </LegalSection>
 
       <LegalSection title="5. Données techniques nécessaires">
@@ -63,6 +72,10 @@ export default function PolitiqueDeConfidentialitePage() {
           traiter temporairement des données techniques telles que l’adresse IP, la date de la requête, la
           page demandée et le type de navigateur. Elles servent à acheminer les pages, sécuriser le service et
           diagnostiquer les erreurs.
+        </p>
+        <p>
+          Les journaux techniques sont conservés le temps nécessaire à la sécurité et au bon fonctionnement
+          du site, au plus 12 mois.
         </p>
         <p>
           Ce traitement repose sur l’intérêt légitime de l’éditeur à assurer le fonctionnement et la sécurité

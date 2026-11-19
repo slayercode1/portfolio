@@ -8,15 +8,17 @@ const contentSecurityPolicy = [
   "form-action 'self'",
   "frame-ancestors 'self'",
   "object-src 'none'",
+  // 'unsafe-inline' assumé : scripts inline de Next/RSC et Cloudflare Rocket Loader ; sortie possible : nonce par requête dans proxy.ts + 'strict-dynamic'.
   `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https:",
+  "img-src 'self' data: blob:",
   "font-src 'self' data:",
   "connect-src 'self'",
   "manifest-src 'self'",
   ...(!isDevelopment ? ["upgrade-insecure-requests"] : []),
 ].join("; ")
 
+// En production, Caddy peut ajouter ou remplacer certains de ces en-têtes.
 const securityHeaders = [
   { key: "Content-Security-Policy", value: contentSecurityPolicy },
   { key: "X-DNS-Prefetch-Control", value: "on" },
@@ -42,11 +44,6 @@ const nextConfig = {
         headers: securityHeaders,
       },
     ]
-  },
-  images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: 'is1-ssl.mzstatic.com' },
-    ],
   },
 }
 

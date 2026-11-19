@@ -51,9 +51,9 @@ export function pageMetadata({ path, title, description }: PageMetadataOptions):
 }
 
 // Dates de dernière modification réelle du contenu, partagées par le sitemap et les pages légales.
-// À mettre à jour uniquement quand le texte de la page change.
+// À mettre à jour à chaque modification du texte de la page, reformulation comprise, et seulement dans ce cas.
 export const CONTENT_UPDATED_ON = {
-  home: '2026-11-16',
-  legalNotice: '2026-08-08',
-  privacyPolicy: '2026-10-28',
+  home: '2026-11-19',
+  legalNotice: '2026-11-19',
+  privacyPolicy: '2026-11-19',
 } as const

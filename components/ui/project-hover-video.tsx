@@ -3,6 +3,14 @@
 import { useEffect, useRef, useState } from 'react'
 import { cn } from '@/lib/utils'
 
+// Une lecture interrompue par la sortie du survol rejette la promesse avec AbortError : c'est attendu.
+// Les autres échecs ne sont signalés qu'en développement ; en production l'aperçu reste simplement l'image.
+function reportPlaybackError(error: unknown) {
+  if (process.env.NODE_ENV !== 'development') return
+  if (error instanceof DOMException && error.name === 'AbortError') return
+  console.error('Lecture de l\'aperçu vidéo impossible :', error)
+}
+
 interface ProjectHoverVideoProps {
   src: string
 }
@@ -19,7 +27,7 @@ export function ProjectHoverVideo({ src }: ProjectHoverVideoProps) {
 
     function playPreview() {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-      void videoRef.current?.play()
+      videoRef.current?.play().catch(reportPlaybackError)
     }
 
     function stopPreview() {

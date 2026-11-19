@@ -280,21 +280,6 @@ export function Camera({ scale, x = 0, y = 0, children }: { scale: number; x?: n
   )
 }
 
-// Liste verticale qui défile avec un fondu en haut et en bas (liste de modèles de la référence).
-export function FadeMask({ children, style }: { children: ReactNode; style?: CSSProperties }) {
-  return (
-    <div
-      style={{
-        maskImage: 'linear-gradient(to bottom, transparent 0%, black 22%, black 78%, transparent 100%)',
-        WebkitMaskImage: 'linear-gradient(to bottom, transparent 0%, black 22%, black 78%, transparent 100%)',
-        ...style,
-      }}
-    >
-      {children}
-    </div>
-  )
-}
-
 // Fin commune : logo du projet seul sur fond gris clair, puis fondu.
 export function EndCard({ start, logo, name }: { start: number; logo: ReactNode; name: string }) {
   const frame = useCurrentFrame()
